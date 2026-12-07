@@ -6,9 +6,9 @@ import "./globals.css";
 import React from "react";
 import { RESUME_DATA } from "@/data/resume-data";
 
-const title = `${RESUME_DATA.name} | ${RESUME_DATA.about}`;
-const description =
-  "Sergej Barkar leads the data and AI platforms at Bank Vontobel in Zürich. Turning enterprise AI into measurable business value in regulated banking.";
+const currentRole = RESUME_DATA.work[0];
+const title = `${RESUME_DATA.name} | ${currentRole.title}`;
+const description = `${RESUME_DATA.about}. ${currentRole.title} at ${currentRole.company}.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://barkar.ch"),
