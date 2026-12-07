@@ -62,22 +62,22 @@ export const RESUME_DATA = {
     {
       company: "InterWorks",
       link: "https://interworks.com",
-      badges: ["Zürich & Sydney"],
+      badges: ["Zürich, Switzerland"],
       title: "Region Lead Switzerland",
-      start: "2021",
+      start: "2023",
       end: "2023",
       description:
-        "Started the Zürich branch and led the Swiss business. Client-facing architect from pre-sales and discovery through delivery, leading project teams across APAC and EMEA.",
+        "Led the Swiss business. Client-facing architect from pre-sales and discovery through delivery, leading project teams across APAC and EMEA.",
     },
     {
       company: "InterWorks",
       link: "https://interworks.com",
-      badges: ["Sydney, Australia"],
+      badges: ["Sydney & Zürich"],
       title: "Solutions Lead",
       start: "2021",
-      end: "2021",
+      end: "2023",
       description:
-        "Shaped business intelligence strategies with clients and designed analytics solutions that work across platforms.",
+        "Moved from Sydney to start the Zürich branch. Shaped business intelligence strategies with clients and designed analytics solutions that work across platforms.",
     },
     {
       company: "InterWorks",
@@ -95,7 +95,7 @@ export const RESUME_DATA = {
       badges: ["Sydney, Australia"],
       title: "Senior Analytics Consultant",
       start: "2018",
-      end: "2020",
+      end: "2019",
       description:
         "Second person on the ground in the Sydney office. Helped clients tie analytics to business strategy, raise adoption of their BI platforms and manage the change that came with it.",
     },
@@ -132,7 +132,7 @@ export const RESUME_DATA = {
     {
       company: "BarkOne Consulting",
       badges: ["London, UK"],
-      title: "Founder & CEO",
+      title: "Founder & Director",
       start: "2013",
       end: "2014",
       description:
