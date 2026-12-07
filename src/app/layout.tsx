@@ -4,25 +4,28 @@ import Script from "next/script";
 
 import "./globals.css";
 import React from "react";
+import { RESUME_DATA } from "@/data/resume-data";
+
+const title = `${RESUME_DATA.name} | ${RESUME_DATA.about}`;
+const description =
+  "Sergej Barkar leads the data and AI platforms at Bank Vontobel in Zürich. Turning enterprise AI into measurable business value in regulated banking.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://barkar.ch"),
   title: {
-    default: "Sergej Barkar | Tech Entrepreneur & Data Solutions Expert",
+    default: title,
     template: "%s | Sergej Barkar",
   },
-  description:
-    "An innovative tech entrepreneur and visionary leader, driving global sustainability through cutting-edge data-centric solutions. Over 12 years of experience in technology and leadership.",
+  description,
   keywords: [
     "Sergej Barkar",
-    "Tech Entrepreneur",
-    "Data Solutions",
-    "Supply Chain",
-    "Sustainability",
-    "Blockchain",
-    "Business Intelligence",
-    "Cloud Architecture",
-    "Data Engineering",
+    "Enterprise AI",
+    "Generative AI",
+    "AI Platforms",
+    "AI Governance",
+    "Data Platforms",
+    "Solution Architecture",
+    "Regulated Banking",
     "Zürich",
     "Switzerland",
   ],
@@ -32,9 +35,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://barkar.ch",
-    title: "Sergej Barkar | Tech Entrepreneur & Data Solutions Expert",
-    description:
-      "An innovative tech entrepreneur and visionary leader, driving global sustainability through cutting-edge data-centric solutions.",
+    title,
+    description,
     siteName: "Sergej Barkar CV",
     images: [
       {
@@ -47,9 +49,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sergej Barkar | Tech Entrepreneur & Data Solutions Expert",
-    description:
-      "An innovative tech entrepreneur and visionary leader, driving global sustainability through cutting-edge data-centric solutions.",
+    title,
+    description,
     creator: "@sbarkar_",
     images: ["/preview.png"],
   },

@@ -11,7 +11,6 @@ import { ProjectCard } from "@/components/project-card";
 
 export const metadata: Metadata = {
   title: `${RESUME_DATA.name} | ${RESUME_DATA.about}`,
-  description: RESUME_DATA.summary,
 };
 
 export default function Page() {
@@ -43,7 +42,10 @@ export default function Page() {
                   size="icon"
                   asChild
                 >
-                  <a href={`mailto:${RESUME_DATA.contact.email}`}>
+                  <a
+                    href={`mailto:${RESUME_DATA.contact.email}`}
+                    aria-label="Email"
+                  >
                     <MailIcon className="size-4" />
                   </a>
                 </Button>
@@ -55,7 +57,7 @@ export default function Page() {
                   size="icon"
                   asChild
                 >
-                  <a href={`tel:${RESUME_DATA.contact.tel}`}>
+                  <a href={`tel:${RESUME_DATA.contact.tel}`} aria-label="Phone">
                     <PhoneIcon className="size-4" />
                   </a>
                 </Button>
@@ -68,7 +70,7 @@ export default function Page() {
                   size="icon"
                   asChild
                 >
-                  <a href={social.url}>
+                  <a href={social.url} aria-label={social.name}>
                     <social.icon className="size-4" />
                   </a>
                 </Button>
@@ -103,13 +105,17 @@ export default function Page() {
           <h2 className="text-xl font-bold">Work Experience</h2>
           {RESUME_DATA.work.map((work) => {
             return (
-              <Card key={work.company}>
+              <Card key={`${work.company}-${work.title}-${work.start}`}>
                 <CardHeader>
                   <div className="flex items-center justify-between gap-x-2 text-base">
                     <h3 className="inline-flex items-center justify-center gap-x-1 leading-none font-semibold">
-                      <a className="hover:underline" href={work.link}>
-                        {work.company}
-                      </a>
+                      {"link" in work ? (
+                        <a className="hover:underline" href={work.link}>
+                          {work.company}
+                        </a>
+                      ) : (
+                        work.company
+                      )}
 
                       <span className="inline-flex gap-x-1">
                         {work.badges.map((badge) => (

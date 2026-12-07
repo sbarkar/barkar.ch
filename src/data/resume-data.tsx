@@ -24,9 +24,9 @@ export const RESUME_DATA = {
   initials: "SB",
   location: "Zürich, Switzerland, CET",
   locationLink: "https://www.google.com/maps/place/Zürich",
-  about: "FUTURE DATA SOLUTIONS",
+  about: "Turning enterprise AI into measurable business value",
   summary:
-    "An innovative tech entrepreneur and visionary leader, driving global sustainability through cutting-edge data-centric solutions and cultivating a culture of innovation and excellence. I have over 12 years of experience in technology and leadership working with companies in the UK, Europe, Australia and the US.",
+    "I lead the data and AI platforms at Bank Vontobel in Zürich, where the job is to make enterprise AI pay off in a regulated bank and keep it trustworthy. Before that I co-founded a supply-chain transparency startup and spent nine years in client-facing consulting and solution architecture at InterWorks and Javelin Group, in London, Sydney and Zürich.",
   avatarUrl: "https://avatars.githubusercontent.com/u/47544355?v=4",
   personalWebsiteUrl: "https://barkar.ch",
   contact: {
@@ -53,8 +53,7 @@ export const RESUME_DATA = {
   education: [
     {
       school: "City, University of London",
-      degree:
-        "Bachelor's Degreee in Computer Science with Artificial Intelligence",
+      degree: "BSc Computer Science with Artificial Intelligence",
       start: "2011",
       end: "2014",
     },
@@ -64,134 +63,124 @@ export const RESUME_DATA = {
       company: "Bank Vontobel AG",
       link: "https://www.vontobel.com",
       badges: ["Zürich, Switzerland"],
-      title: "Head Data & AI Solutions Hub",
+      title: "Director, Head of Data & AI Platforms",
       start: "2024",
       end: "Present",
       description:
-        "Leading a team that leverages data to drive business value through advanced Analytics and GenAI Platforms, enabling data-driven decision-making and fostering innovation across the organization.",
+        "Leading the bank's data and AI platforms and the teams that build and run them, from analytics to generative AI. The goal is measurable business value from enterprise AI in a regulated environment.",
     },
     {
-      company: "Transparency as a Service AG",
-      link: "https://taas-ag.com",
+      company: "Transparency-as-a-Service AG",
       badges: ["Zürich, Switzerland"],
-      title: "Founder & CEO",
-      /*logo: ParabolLogo,*/
+      title: "Co-Founder & CEO",
       start: "2023",
       end: "2024",
       description:
-        "Spearheaded the creation and expansion of a blockchain-based platform for enhancing supply chain transparency and quality control, driving the company to serve over 40 companies globally within a year, while fostering a culture of innovation and securing full compliance with major data protection and sustainability standards.",
+        "Co-founded a supply-chain traceability platform that showed who made a product, how it was made and how it was transported. Grew it to serve over 40 companies within a year.",
     },
     {
       company: "InterWorks",
       link: "https://interworks.com",
       badges: ["Zürich & Sydney"],
-      title: "Region Lead",
-      /*logo: ParabolLogo,*/
+      title: "Region Lead Switzerland",
       start: "2021",
       end: "2023",
       description:
-        "Drove significant growth in the APAC and EMEA markets through leadership in cloud architecture and team management, directly contributing to a notable increase in revenue and client satisfaction by pioneering automation solutions and strategic project leadership in key industries.",
+        "Started the Zürich branch and led the Swiss business. Client-facing architect from pre-sales and discovery through delivery, leading project teams across APAC and EMEA.",
     },
     {
       company: "InterWorks",
       link: "https://interworks.com",
       badges: ["Sydney, Australia"],
       title: "Solutions Lead",
-      /*logo: ParabolLogo,*/
       start: "2021",
       end: "2021",
       description:
-        "Championed the development and implementation of comprehensive business intelligence strategies, driving seamless integration of cross-platform analytics solutions to deliver consistent, high-impact user experiences and fortify client business outcomes in a competitive market.",
+        "Shaped business intelligence strategies with clients and designed analytics solutions that work across platforms.",
     },
     {
       company: "InterWorks",
       link: "https://interworks.com",
       badges: ["Sydney, Australia"],
       title: "Platforms Architect",
-      /*logo: ParabolLogo,*/
       start: "2020",
       end: "2021",
       description:
-        "Pioneered advanced analytics infrastructure, harmonising on-premise and cloud ecosystems to elevate performance, security, and data accessibility, while optimising high-availability and disaster recovery strategies to support scalable growth and future-proofing the analytics landscape.",
+        "Designed analytics infrastructure across on-premise and cloud, covering performance, security, high availability and disaster recovery.",
     },
     {
       company: "InterWorks",
       link: "https://interworks.com",
       badges: ["Sydney, Australia"],
       title: "Senior Analytics Consultant",
-      /*logo: ParabolLogo,*/
       start: "2018",
       end: "2020",
       description:
-        "Orchestrated a convergence of data analytics and business strategy, fostering a culture of data-driven decision making, enhancing BI platform adoption, and spearheading change management to ensure agile and impactful analytics practices.",
+        "Second person on the ground in the Sydney office. Helped clients tie analytics to business strategy, raise adoption of their BI platforms and manage the change that came with it.",
     },
     {
       company: "Javelin Group (part of Accenture Strategy)",
       link: "https://www.javelingroup.com/",
       badges: ["London, UK"],
-      title: "Senior Analytics Consultant",
-      /*logo: ParabolLogo,*/
+      title: "Senior Consultant",
       start: "2016",
       end: "2018",
       description:
-        "Strategically guided cross-platform analytics integration, tailored education and community building within teams, and implemented comprehensive data analytics platforms, driving transformative business intelligence solutions and user experience optimisation for the largest retailers on the planet.",
+        "Built analytics platforms and data-literacy programmes for leading UK retailers and consumer brands.",
     },
     {
       company: "InterWorks",
       link: "https://interworks.com",
       badges: ["London, UK"],
       title: "Senior Analytics Consultant",
-      /*logo: ParabolLogo,*/
       start: "2015",
       end: "2016",
       description:
-        "Led advanced data analysis initiatives, devising comprehensive business intelligence solutions and Tableau visualisations, overseeing data governance, and articulating data-driven strategies to stakeholders, facilitating organisation-wide upskilling in data literacy.",
+        "Led data analysis projects and built business intelligence solutions in Tableau, including data governance and data-literacy training for client teams.",
     },
     {
       company: "InterWorks",
       link: "https://interworks.com",
       badges: ["London, UK"],
       title: "Analytics Consultant",
-      /*logo: ParabolLogo,*/
       start: "2014",
       end: "2015",
       description:
-        "Synthesised complex datasets into strategic insights using Tableau, crafting interactive dashboards for informed decision-making, while ensuring database accuracy and contributing to the organisation's data strategy.",
+        "Turned complex datasets into interactive Tableau dashboards that clients used to make decisions.",
     },
     {
       company: "BarkOne Consulting",
-      link: "https://barkone.co.uk",
       badges: ["London, UK"],
-      title: "Foudner & CEO",
-      /*logo: ParabolLogo,*/
+      title: "Founder & CEO",
       start: "2013",
       end: "2014",
       description:
-        "Established and led an IT consultancy, delivering bespoke software solutions and driving business growth through strategic leadership.",
+        "Founded and ran an IT consultancy that built bespoke software for its clients.",
     },
   ],
   skills: [
-    "Leadership",
-    "Communication",
-    "Team Management",
-    "Sales",
-    "Strategy",
-    "Supply Chain",
-    "Marketing",
-    "Cloud",
-    "Architecture",
-    "Change Management",
-    "Business Intelligence",
+    "Enterprise AI",
+    "Generative AI",
+    "Agentic Workflows",
+    "Evaluation Design",
+    "AI Governance",
+    "Claude API",
+    "Claude Code",
+    "Microsoft Foundry",
+    "Copilot Studio",
+    "Solution Architecture",
+    "Pre-Sales",
+    "Data Platforms",
+    "Snowflake",
+    "Azure",
+    "AWS",
+    "Python",
+    "SQL",
+    "Terraform",
     "Data Governance",
-    "Data Literacy",
-    "Data Visualisation",
-    "Data Warehousing",
-    "ETL",
-    "Machine Learning",
-    "Artificial Intelligence",
-    "Data Science",
-    "Data Engineering",
     "Analytics",
+    "Leadership",
+    "Change Management",
     "Enablement",
   ],
   languages: [
@@ -203,7 +192,45 @@ export const RESUME_DATA = {
   ],
   projects: [
     {
-      title: "Transparency as a Service AG",
+      title: "Znacht",
+      techStack: [
+        "Side Project",
+        "Python",
+        "Claude API",
+        "FastAPI",
+        "Home Assistant",
+      ],
+      description:
+        "Open-source household meal planner. Claude proposes the week, deterministic checks validate every output and a person approves",
+      link: {
+        label: "GitHub",
+        href: "https://github.com/sbarkar/znacht",
+      },
+    },
+    {
+      title: "Homelab SRE Agent",
+      techStack: ["Side Project", "Claude", "MCP", "Proxmox", "Home Assistant"],
+      description:
+        "A scheduled agent that manages my Proxmox homelab and Home Assistant so I don't have to",
+    },
+    {
+      title: "Foundry Observability Demo",
+      techStack: [
+        "Side Project",
+        "Microsoft Foundry",
+        "OpenTelemetry",
+        "Python",
+        "Bicep",
+      ],
+      description:
+        "An example of deploying a simple, compliant GenAI use case on Microsoft Foundry with full observability and monitoring",
+      link: {
+        label: "GitHub",
+        href: "https://github.com/sbarkar/foundry-observability-demo",
+      },
+    },
+    {
+      title: "Transparency-as-a-Service AG",
       techStack: [
         "Startup",
         "Sales",
@@ -215,10 +242,6 @@ export const RESUME_DATA = {
       ],
       description:
         "Platform to automate gathering of sustainability data from agricultural supply chains and fighting counterfeit products",
-      link: {
-        label: "taas-ag.com",
-        href: "https://taas-ag.com/",
-      },
     },
     {
       title: "InterWorks Translate",
@@ -256,10 +279,6 @@ export const RESUME_DATA = {
         "PostgreSQL",
       ],
       description: "Platform for curated 1 on 1 meals with interesting people",
-      link: {
-        label: "CircleMeal",
-        href: "https://circlemeal.com/",
-      },
     },
     {
       title: "WebOS",
