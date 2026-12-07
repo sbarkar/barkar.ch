@@ -44,7 +44,7 @@ export const RESUME_DATA = {
       company: "Bank Vontobel AG",
       link: "https://www.vontobel.com",
       badges: ["Zürich, Switzerland"],
-      title: "Director, Head of Data & AI Platforms",
+      title: "Director, Head of Data & AI Platform",
       start: "2024",
       end: "Present",
       description:
